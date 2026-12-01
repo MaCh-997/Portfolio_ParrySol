@@ -71,11 +71,11 @@ public class ObjectMoving : MonoBehaviour
                     ScoreManager.Instance.AddScore(100);
                 } //追加しました
                 
-                Debug.Log("Parry Success");
+                Debug.Log("Parry Successed");
             }
             else
             {
-                Debug.Log("???K?[?h");
+                Debug.Log("Parry Failed");
             }        
         }
         
