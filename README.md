@@ -1,0 +1,2 @@
+# Portfolio_ParrySol
+VRゲーム「ParrySol」開発時に私が担当した部分をまとめたリポジトリです
